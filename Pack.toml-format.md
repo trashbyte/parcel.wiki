@@ -1,6 +1,6 @@
 This page documents the pack.toml format.
 
-### Pack metadata
+## Pack metadata
 
 ```toml
 [pack]
@@ -25,7 +25,7 @@ loaderVersion = "40.2.0"
 
 All fields are required. There should only be one `[pack]` section in a pack.toml file.
 
-### Mods
+## Mods
 
 ```toml
 [[mod]]
@@ -47,3 +47,48 @@ note = "client-side only, totally optional"
 | `note` | No | A note attached to the mod entry. Useful for keeping track of what mods a certain library is included for, for example. |
 
 There should be one `[[mod]]` section for each mod in the pack.
+
+## Mod usage
+
+These are the valid options for the `server` and `client` fields:
+
+* `required` - mod is required on this side.
+* `optional` - mod can be enabled or disabled on this side without issues.
+* `unsupported` - mod does not run on this side.
+* `excluded` - mod *can* run on this side, but it was intentionally excluded from the pack. This is functionally the same as `unsupported`, but makes it clearer that the mod is excluded by design.
+
+## Mod sources
+
+Each mod source has a different format for the `source` field.
+
+### Modrinth
+
+```toml
+source = { type = "modrinth", project = "h1E7sQNL", version = "VvDjNlZJ" }
+```
+
+| Sub-field | Description |
+|-------|-------------|
+| `type` | the value "modrinth" designates a mod sourced from Modrinth. |
+| `project` | the Modrinth project ID for the mod. |
+| `version` | the Modrinth version ID for the specific version of the mod used in the pack. |
+
+### CurseForge
+
+```toml
+source = { type = "curseforge", project = "240630", file = "3831559" }
+```
+
+| Sub-field | Description |
+|-------|-------------|
+| `type` | the value "curseforge" designates a mod sourced from CurseForge. |
+| `project` | the CurseForge project ID for the mod. |
+| `file` | the CurseForge file ID for the specific version of the mod used in the pack. |
+
+### Git repository
+
+Not implemented yet! Coming soon.
+
+### Plain URL
+
+Not implemented yet! Coming soon.

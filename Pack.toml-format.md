@@ -1,4 +1,4 @@
-This page documents the pack.toml format.
+This page documents the pack.toml format. It uses the [TOML](https://toml.io/) format which is simple and easy to use. The pack.toml format is designed to easily be edited by hand. A pack.toml file should contain a `[pack]` section containing pack metadata, and one `[[mod]]` section for each mod in the pack. Details below.
 
 ## Pack metadata
 

@@ -82,6 +82,23 @@ The possible statuses for a mod are:
 </tr>
 </tbody></table>
 
+The button on the far right may be in one of a few states:
+
+<table><tbody>
+<tr>
+  <td><img src="https://github.com/trashbyte/parcel/blob/main/doc/btn-download.png" alt="download button" /></td>
+  <td>The file is ready to be downloaded. Press this to start the download.</td>
+</tr>
+<tr>
+  <td><img src="https://github.com/trashbyte/parcel/blob/main/doc/btn-uptodate.png" alt="up-to-date button" /></td>
+  <td>The file is downloaded and up to date.</td>
+</tr>
+<tr>
+  <td><img src="https://github.com/trashbyte/parcel/blob/main/doc/btn-remove.png" alt="remove button" /></td>
+  <td>This optional mod has been downloaded. Press this to remove it.</td>
+</tr>
+</tbody></table>
+
 ## Parcel usage (for modpack authors)
 
 TODO

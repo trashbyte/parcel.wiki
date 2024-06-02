@@ -49,6 +49,39 @@ Each mod in the pack (for the currently selected side - client or server) will a
 * **F**: Indicates whether the mod is optional or required.
 * **G**: Download / delete button (details below).
 
+The possible statuses for a mod are:
+
+<table><tbody>
+<tr>
+  <td width="160" align="center"><img src="https://github.com/trashbyte/parcel/blob/main/assets/icons/unknown.png" alt="unknown" /> Unknown</td>
+  <td>The status of the mod is not known. This will always be the case before Parcel fetches information about the mod from the source.</td>
+</tr>
+<tr>
+  <td align="center"><img src="https://github.com/trashbyte/parcel/blob/main/assets/icons/missing.png" alt="missing" /> Missing</td>
+  <td>There is no local file for this mod. </td>
+</tr>
+<tr>
+  <td align="center"><img src="https://github.com/trashbyte/parcel/blob/main/assets/icons/downloading.png" alt="downloading" /> Downloading</td>
+  <td>The file for this mod is currently being downloaded. </td>
+</tr>
+<tr>
+  <td align="center"><img src="https://github.com/trashbyte/parcel/blob/main/assets/icons/behind-pack.png" alt="behind pack" /> Behind pack</td>
+  <td>A local file exists for this mod, but it requires an update to be up-to-date with the modpack.</td>
+</tr>
+<tr>
+  <td><img src="https://github.com/trashbyte/parcel/blob/main/assets/icons/behind-source.png" alt="behind source" /> Behind source</td>
+  <td>There is a local file for this mod, and it's up to date with the pack, but there is a newer version of the mod available. This is for modpack authors - as a normal user, you don't need to do anything for this.</td>
+</tr>
+<tr>
+  <td align="center"><img src="https://github.com/trashbyte/parcel/blob/main/assets/icons/current.png" alt="current" /> Current</td>
+  <td>The latest version of the mod is downloaded and ready, and there's no new update available. </td>
+</tr>
+<tr>
+  <td align="center"><img src="https://github.com/trashbyte/parcel/blob/main/assets/icons/optional-rejected.png" alt="ignored" /> Ignored</td>
+  <td>This is an optional mod and you do not currently have it downloaded.</td>
+</tr>
+</tbody></table>
+
 ## Parcel usage (for modpack authors)
 
 TODO

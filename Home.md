@@ -41,7 +41,7 @@ Each mod in the pack (for the currently selected side - client or server) will a
 
 <p align="center"><img src="https://github.com/trashbyte/parcel/blob/main/doc/mod-entry.png" alt="Parcel mod list entry" /></p>
 
-* **A**: An icon indicating the mod's source.
+* **A**: An icon indicating the mod's source. You can click on this to open the mod's source page in a browser.
 * **B**: The thumbnail for the mod.
 * **C**: The name of the mod.
 * **D**: The note attached to this mod, if any.
